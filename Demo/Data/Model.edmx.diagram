@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="bf6ee89ce74e45e0a30761621299724f" Name="Diagram1">
+        <EntityTypeShape EntityType="DemoModel.address" Width="1.5" PointX="0.75" PointY="13.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.category" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.city" Width="1.5" PointX="1.5" PointY="21.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.manufacturer" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.order" Width="1.5" PointX="3" PointY="16.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.orderproduct" Width="1.5" PointX="5.25" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.role" Width="1.5" PointX="1.5" PointY="29.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.status" Width="1.5" PointX="0.75" PointY="17.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.street" Width="1.5" PointX="1.5" PointY="23.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.supplier" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.unit" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoModel.user" Width="1.5" PointX="0.75" PointY="26.125" IsExpanded="true" />
+        <AssociationConnector Association="DemoModel.FK_address_city" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_address_street" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_order_address" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_product_category" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_product_manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_order_status" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_order_user" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_orderproduct_order" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_orderproduct_product" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_product_supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_product_unit" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoModel.FK_user_role" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,63 @@
+﻿<Page x:Class="Demo.Pages.OrderListPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Demo.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="Заказы">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,10" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button x:Name="btnAddOrder" Content="Добавить заказ" Width="100" Click="BtnAddOrder_Click" Visibility="Collapsed" Margin="0,0,10,0"/>
+            <Button x:Name="btnDeleteOrder" Content="Удалить заказ" Width="100" Height="30" 
+                    Click="BtnDeleteOrder_Click" Visibility="Collapsed" 
+                    Background="#DC143C" Margin="0,0,10,0"/>
+        </StackPanel>
+
+        <ListBox x:Name="lstOrders" Grid.Row="1" BorderThickness="0"
+                 MouseDoubleClick="LstOrders_MouseDoubleClick"
+                 HorizontalContentAlignment="Stretch"
+                 ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border Background="White" Margin="0,0,0,10" 
+                            Padding="5" BorderBrush="Black" BorderThickness="2">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="200"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Border Grid.Column="0" BorderBrush="Black" BorderThickness="1" Margin="0,0,10,0">
+                                <StackPanel Grid.Column="0" Margin="0,0,15,0" VerticalAlignment="Top">
+                                    <TextBlock Text="{Binding Id, StringFormat=Номер заказа: {0}}" FontSize="16" Margin="0,0,0,5"/>
+
+                                    <TextBlock Text="{Binding StatusTitle, StringFormat=Статус заказа: {0}}" Margin="0,2"/>
+
+                                    <TextBlock Text="{Binding Address, StringFormat=Адрес пункта выдачи: {0}}" Margin="0,2"/>
+
+                                    <TextBlock Text="{Binding OrderDate, StringFormat=Дата заказа: {0:dd.MM.yyyy}}" Margin="0,2"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Grid.Column="1" BorderBrush="Black" BorderThickness="2" 
+                                    VerticalAlignment="Stretch">
+                                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                                    <TextBlock Text="Дата доставки" TextAlignment="Center"/>
+                                    <TextBlock Text="{Binding DeliveryDate, StringFormat={}{0:dd.MM.yyyy}}" FontSize="18"/>
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </Grid>
+</Page>
